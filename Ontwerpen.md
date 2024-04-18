@@ -12,7 +12,8 @@ Eerst ben ik begonnen met een simpele breakdown schets om een beetje te kijken h
 ## Uitwerken in figma schets
 Ik heb hierna de functie met verschillenden states uitgewerkt. Deze kun je [hier](https://www.figma.com/file/jcsj4kZuLx4HB96lXv6XLJ/Untitled?type=design&node-id=0%3A1&mode=design&t=hXp5xJP2ZiIUlUm2-1) zien.
 
-![image](https://github.com/Daan645/user-experience-enhanced-website/assets/54812898/3e078ba6-a8f5-488d-b50b-ffe293574d57)
+![image](https://github.com/Daan645/user-experience-enhanced-website/assets/54812898/19f86aa4-cd9e-4c62-9f24-2017dd70ea98)
+
 
 
 
