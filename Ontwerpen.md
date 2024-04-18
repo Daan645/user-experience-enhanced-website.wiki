@@ -1,7 +1,7 @@
 ## 15-4-24 eerste uml schets favorieten functie
 We hebben vandaag met het groepje van oba een favorieten functie ontworpen. Dit is het gezamelijke ontwerp.
 
-![image](https://github.com/Daan645/user-experience-enhanced-website/assets/54812898/f7ecea46-cd07-45fd-9793-47ab8071b438)
+![WhatsApp Image 2024-04-18 at 23 09 47](https://github.com/Daan645/user-experience-enhanced-website/assets/54812898/f3189184-654e-46e1-928d-b062e4066bfe)
 
 ## Breadcrumb ontwerp
 Ik heb een breadcrumb ontworpen zodat de gebruiker weet op welke pagina's zij of hij is geweest.
