@@ -1,2 +1,15 @@
 ## 15-4-24 eerste uml schets favorieten functie
-We hebben vandaag met het groepje van oba een favorieten functie ontworpen. Dit is de gezamelijke 
+We hebben vandaag met het groepje van oba een favorieten functie ontworpen. Dit is het gezamelijke ontwerp.
+
+## Breadcrumb ontwerp
+Ik heb een breadcrumb ontworpen zodat de gebruiker weet op welke pagina's zij of hij is geweest.
+
+### Breakdown schets
+Eerst ben ik begonnen met een simpele breakdown schets om een beetje te kijken hoe ik het wou hebben en welke elementen ik nodig had.
+
+![WhatsApp Image 2024-04-18 at 23 00 08](https://github.com/Daan645/user-experience-enhanced-website/assets/54812898/82b99222-ff35-4e3c-9d27-e9025d53ad13)
+
+## Uitwerken in figma schets
+Ik heb hierna de functie met verschillenden states uitgewerkt. Deze kun je [hier](https://www.figma.com/file/jcsj4kZuLx4HB96lXv6XLJ/Untitled?type=design&node-id=0%3A1&mode=design&t=hXp5xJP2ZiIUlUm2-1) zien.
+
+
