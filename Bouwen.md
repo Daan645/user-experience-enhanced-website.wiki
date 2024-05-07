@@ -19,3 +19,4 @@ Ik heb de width van mijn img standaard aan html meegegeven zodat deze standaard 
 </section>
 
 ```
+
